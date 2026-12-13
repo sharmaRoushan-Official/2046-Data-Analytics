@@ -1,0 +1,933 @@
+2046 -- Data Analysis Introduction
+-------------------------------------------------
+1. What is Data?
+Data means raw facts, values, observations, or information collected from different source.
+
+Example
+-----------
+Student Name: Amogh
+Age: 25
+marks: 85
+City:Pune
+------------------------------------------------------------------------------
+or Company may have:
+Product		Sales
+Laptop		50
+Mobile		120
+Tablet		75
+----------------------------------------------------------------------------
+2. What is Data Analysis?
+----------------
+Data Analysis is the process of examine, cleaning, transform, and interpreting data to find useful information, patterns and insight that help in decision-making.
+---------------------------------------------------------------------------------------------------
+In Simple Word:
+Data Analysis means converting raw data into useful information.
+------------------------------------------------------------------------------------------------
+
+Raw Data
+   |
+Collect Data
+   |
+Clean Data
+   |
+Organize Data
+   |
+Pattern
+   |
+Generate Insight
+   |
+Make Decision
+-------------------------------------------------------------------------------
+
+3. Simple real-life Example
+
+suppose a shop has this sales data:
+--------------------------------------------------
+Produce		Sales
+Laptop		20
+Mobile		80
+Tablet		30
+Laptop		25
+Mobile		90
+Tablet		35
+
+---
+Looking at the raw data doesn't immediately tell us much.
+
+After analysis we find some information 
+
+Mobile - 170
+laptop - 45
+Tablet -65
+------------------------------------------------------
+Mobile ---> Highest Sales
+Tablet ---> Medium sales
+Laptop ---> Lowest Sales
+------------------------------------------------------------------------------------------------
+Now the shop owner can make a decision
+
+"Mobile Phones are selling more, So i should maintain more mobile inventory."
+
+-----------------------------------------------------------------------------------------------------
+4. Why Do We need Data Analysis?
+-------------------------------------------------------
+
+Modern Organization generate huge amounts of data.
+
+
+For Example:
+
+> Customer Data
+> Sales Data
+> Employee Data
+> Financial Data
+> Website Data
+> Social Media Data
+> Product Data
+> Transaction Data
+
+Raw data alone is not very useful.
+
+We need analysis to user stand what the data is telling us.
+-----------------------------------------------------------------------
+
+Main reasons:
+
+1. To understand data
+------------------------------------
+Data analysis help us to understand large datasets.
+
+
+100,000 customer records
+
+Instead of manually looking every records, we can analyze
+
+Total Customer
+Average Age
+Most common city
+Average Purchase
+Top customers
+----------------------------------------------------------------------------------------------
+
+2. To find Pattern
+
+Analysis helps to identify patterns
+
+Example
+
+Monday ---   20,000
+Tuesday ---  22,000
+Wednesday -- 21,000
+Thursday --- 35,000
+Friday ----- 50,000
+
+We can identify 
+
+Sales increate towards the weekend.
+---------------------------------------------------------------------------------
+
+3. To Find Trends
+
+A trends shows how something changes over time.
+
+Example
+
+2023 ---> 10 Lakh
+2024 ---> 15 Lakh
+2025 ---> 22 lakh
+2026 ---> 30 lakh
+
+We can identify an increasing sales trend.
+-----------------------------------------------------------------------------------------------------
+
+4. To Find Problems
+---------------------------
+
+Data analysis can identify unusual or problematic data.
+
+Example
+-------------------
+Normal Transaction - 500-5,000
+
+Transaction
+5,00,000
+------------------------------------------------------------------------
+This unusual value may require investigation.
+---------------------------------------------------------------------------------------------------
+5. To Make Better Decisions
+----------------------------------------------------
+This is one of the biggest reason for Data Analysis
+-----------------------------------------------------------------------
+Without Data:
+	
+	"I think customers prefers product A"
+
+With Data:
+	"70% of customers purchased Product A"
+
+The second statement is supported by an evidence.
+---------------------------------------------------------------------------------
+5. Data analysis in Real Life
+---------------------------
+
+E-Commerce
+
+Companies analyze:
+
+> Most Purchased Products
+> Customer Spending
+> Sales by city
+> Return rates
+> Customer behavior
+
+They can then decide:
+Which products should we promote?
+----------------------------------------------------
+
+Banking:
+
+Bank analze:
+> Transaction
+> Customer spending
+> Loan history
+> Credit behavior
+> Fraud Pattern
+
+----------------------------------------------------------------------------------------
+
+They can identify:
+
+Potentially suspicious transaction.
+-----------------------------------------------------------------------------------------------------
+
+Healthcare
+-------------------
+Hospitals analyze:
+
+> Patient records
+> Disease
+> Treatment outcomes
+> Medicine usage
+> Patient demographics
+--------------------------------------------------------------------------
+They can identify:
+
+> Which disease are increasing in a particular area.
+
+------------------------------------------------------------------------------------------------
+
+Education
+--------------
+School/College analze:
+
+> Student marks
+> Attendance
+> Performance
+> Subject-wise results
+--------------------------------
+Example:
+
+Math Average - 82%
+Physics Average - 61%
+
+This institute can identify:
+Students need more support in Physics.
+-------------------------------------------------------------------------------------
+
+6. Data analysis VS Data
+-------------------------------------------------
+
+Data 
+-------
+85
+65
+82
+91
+45
+
+
+This is raw information
+-----------------------------------------
+
+Data Analysis
+----------------------
+Average - 73.6
+Highest - 91
+Lowest - 45
+----------------------------------------------------
+now we have meaningful information
+----------------------------------------------------------------------------------------------------
+
+7. Data Analysis VS Data Analytics
+-----------------------------------------------------------
+
+These Terms are related but not exactly the same.
+--------------------------------------------------------------------------
+Data Analysis:
+
+Focuses mainly on
+	Understanding and examining data to generate insights.
+-------------------------------------------------------------
+Data Analytics
+------------------------
+is broader and can includes:
+
+> Data Collection
+> Data preparation
+> Data analysis
+> Visualization
+> Statistical Analysis
+> Predictive Analysis
+> Business Decision-Making
+-------------------------------------------------
+
+Data Analysis = Analyze the data
+
+Data Analytics = Complete process of using data to generate insight and support decision.
+----------------------------------------------------------------------------------------------------
+
+8. Types of Data Analysis
+-------------------------------------------------------
+There are four commonly categories:
+
+1. Descriptive Analysis
+	What happened?
+
+	>> Sales where 50 lakes in 2025
+
+2. Diagnostic Analysis 
+	Why did it happen?
+
+	Sales decreased because product availability was low
+
+3. Predictive Analysis
+	What might happen?
+
+	Sales may increase by 15% next month
+
+
+4. Prescriptive  Analysis
+What should we do?
+
+	Increase inventory and run a promotional campaign.
+
+-------------------------------------------------------------------------------------------
+
+9. Complete Data Analysis Workflow
+-----------------------------------------------
+		Data
+		  |
+	Data collection
+		  |
+	Data Understanding
+		  |
+	Data Cleaning
+		  |
+	Data Transformation
+		  |
+	Exploratory Analysis
+		  |
+	Statistical Analysis
+		  |
+	Data Visualization
+		  |
+	Find Insights
+		  |
+	Business Decision
+--------------------------------------------------------------------------------------------
+Example
+
+Customer Data
+	|
+Clean Missing Values
+	|
+Remove duplicates
+	|
+Calculate average spending
+	|
+Find top customer
+	|
+Create charts
+	|
+Identify customer trends
+	|
+Business decides what to sell/promote
+-------------------------------------------------------------------------------------
+10. Why Start Data Analysis
+-------------------------------------------
+
+NumPy is a tool
+Pandas is a tool
+SQL is a tool
+Excel is a tool
+PowerBI is a tool
+-------------------------------------------------------------------
+Excel - Basic Analysis
+SQL   - Database analysis
+NumPy - Numerical operation
+pandas - Data manipulation
+matplotlib - Visualization
+Seaborn --- statistical visualization
+powerBi -- Business dashboards
+-------------------------------------------------------------------------------------------
+Note:
+
+Data is everywhere, but raw data does not directly provide useful information. Data Analysis is the process of converting raw data into meaning information, identifying patterns and trends, and generating insights that helps us make better decisions.
+
+-----------------------------------------------------------------------------------------------------------
+
+NumPy
+Pandas
+Visualization
+SQL
+---------------------------------------
+
+Module 1: Introduction to NumPy
+--------------------------------------------------------
+1. What is NumPy?
+----------------------------------------------------
+NumPy = Numerical Python
+---------------------------------------
+NumPy is a Python Library used for:
+
+* Numerical calculations
+* Array operations
+* Mathematical Operations
+* Statistical calculations
+* Matrix Operations
+* Scientific computing
+* Data Analysis
+* Machine Learning
+-------------------------------------------------------------------------------------
+The main object NumPy is NumPy array (ndarray)
+-----------------------------------------------------------------------------------------------------
+Installation of NumPy
+---------------------------------------------------
+open CMD:  pip install numpy
+-----------------------------
+
+#### Why Do we need NumPy?
+-------------------------------------
+Python Provides Lists:
+
+numbers = [10,20,30,40]
+
+But NumPy provides highly optimized arrays.
+
+import numpy as np
+numbers = np.array([10,20,30,40])
+
+
+------------------------------------------------------
+
+NumPy arrays are designed for numerical operations and generally provide much faster, more memory efficient operations than ordinary python lists for large numerical dataset.
+
+---------------------------------------------------------------------------------------------------
+
+DESCRIPTION
+    NumPy
+    =====
+
+    Provides
+      1. An array object of arbitrary homogeneous items
+      2. Fast mathematical operations over arrays
+      3. Linear Algebra, Fourier Transforms, Random Number Generation
+
+
+3. NumPy vs Python Lists
+--------------------------------------------------------
+Python List:
+
+numbers = [10,20,30,40]
+print(numbers)
+
+output
+[10,20,30,40]
+
+-------------------------------
+NumPy Array
+
+
+arrayNumbers = np.array([10,20,30,40])
+print(arrayNumbers)
+
+Output
+------
+[10 20 30 40]
+------------------------------
+Import Difference
+-------------------
+a = [1,2,3]
+b = [4,5,6]
+print(a+b)
+
+# here + joins the lists
+
+[1, 2, 3, 4, 5, 6]
+------------------------------------------------
+a = np.array([1,2,3])
+b = np.array([4,5,6])
+print(a+b)
+
+## Here NumPy performs element-wise addition
+
+[5 7 9]
+-----------------------------------------------------------------------
+
+4. NumPy Installation
+
+pip install numpy
+-------------------------------------------------
+
+
+Then 
+import numpy as np
+-------------------------------------------------------------------------------
+
+
+5. Check NumPy Version
+---------------------------
+
+
+-----------------------------------------------------------------------------------------------------
+Total - 15
+-------------------
+
+Module: 1 Introduction to pandas
+---------------------------------------
+1. What is pandas?
+2. Introduction to Data Analysis
+3. Feature and applications of pandas
+4. Advantages of pandas
+5. Pandas vs NumPy
+6. Pandas Series and DataFrame
+7. Pandas Installation
+8. Importing Pandas
+9. Understanding pandas documentation
+10. Introduction to Jupyter Notebook
+
+---------------------------------------------
+
+Module 2: Series One-Dimensional Data Structure
+1. What is a series?
+2. Creating Series
+3. Creating series from lists
+4. Creating Series from tuples
+5. Creating Series from Dictionary
+6. Creating Seirs from NumPy Array
+7. Custom Indexing
+8. Accessing Series Elements
+9. Indexing and Slicing
+10. Series Attributes
+11. Series Methods
+12. Arithmetic Operations
+13. Vectorized Operations
+14. Handling Missing Values in Seris
+15. Sorting Series
+
+----------------------------------------------
+Module 3: Data Frame-Two-Dimensional Data Structure
+
+1. What is DataFrame?
+2. Creating DataFrame
+3. DataFrame from dictionary
+4. DataFrame from Lists
+5. DataFrame from List of Dictionaries
+6. DataFrame from NumPy Array
+7. DataFrame from Series
+8. Custom Row and column Index
+9. Understanding Rows and columns
+10. DataFrame Attributes
+11. DataFrame Method
+12. Selecting Columns
+13. Selecting Rows
+14. Adding New Columns
+15. Updating Existing Columns
+16. Deleting Rows and Columns
+17. DataFrame operations
+
+---------------------------------------------------------
+
+Module 4: Data Inspection and Exploration
+
+1. head()
+2. tail()
+3. sample()
+4. info()
+5. describe()
+6. shape
+7. size
+8. columns
+9. index
+10. dtypes
+11. values
+12. ndim
+13. memeory_usage()
+14. nunique()
+15. unique()
+16. value_counts()
+17. describe(include='all')
+
+--------------------------------------------------------------
+
+Module 5: Data Selection, Indexing and Filtering
+--------------------------------------------------------------
+1. Label-based indexing- loc()
+2. position based indexing- iloc()
+3. Selecting single rows
+4. Selecting Multiple rows
+5. Selecting single column
+6. Selecting multiple columns
+7. Rows and column slicing
+8. conditional filtering
+9. multiple conditions (&,|,~)
+10. isin()
+11. between()
+12. query()
+13. where()
+14. mask()
+15. setting and resetting index
+16. MultiIndex introduction
+------------------------------------------------------------------------
+
+Module 6: Data Cleaning and Preprocessing
+
+1. Introduction to data cleaning
+2. Identifying Missing values
+3. isnull() and isna()
+4. notnull() and notna()
+5. dopna()
+6. fillna()
+7. Forward fill(ffill)
+8. Backward fill(bfill)
+9. Handling Duplicate Records
+10. duplicated()
+12. Replacing values(replace())
+13. Renaming columns
+14. Handling Incorrect Data
+15. Changing Data types(astype())
+16. String Cleaning
+17. Handling Outliers
+18. Data Validation
+
+-----------------------------------------------------------------
+Module 7: Data Manipulation and Transformation
+
+1. Adding Columns
+2. Updating Columns
+3. Removing Columns
+4. Applying functions(apply())
+5. Element-wise operations(map())
+6. applymap()/DataFrame.map()
+7. Lambda function with pandas
+8. assign()
+9. insert()
+10. replace()
+11. rename()
+12. sort_values()
+13. sort_index()
+14. rank()
+15. shift()
+16. diff()
+17. pct_change()
+18. clip()
+
+--------------------------------------------
+Module 8: Group By and Aggregation
+
+1. Introduction to GroupBy
+2. groupby()
+3. Grouping by Single column
+4. Grouping by Multiple columns
+5. count()
+6. sum()
+7. mean()
+8. median()
+9. min() and max()
+10. std() and var()
+11. agg()
+12. multiple Aggregation functions
+13. Named Aggregation
+14. transform()
+15. filter()
+16. size() vs count()
+18. Real-world GroupBy problems
+
+--------------------------------------------------------
+
+Module 9: Combining and merging DataFrames
+
+1. Introduction to combining Data
+2. concat()
+3. Row-wise concatenation
+4. column-wise concatenation
+5. merge()
+6. inner join
+7. left join
+8. right join
+9. outer join
+10. cross join
+11. self join
+12. joining on multiple columns
+13. join()
+14. handling duplicate column names
+15. handling missing values after joins
+16. merge_asof() introduction
+-------------------------------------------------
+Module 10: working with Text and String Data
+1. Introduction to string operations
+2. .str Accessor
+3. lower() and upper()
+4. title() and capitalize()
+5. strp(), lstrip(), rstip()
+6. contains()
+7. startswith() and endswith()
+8. replace()
+9. split()
+10. extract()
+11. find()
+12. len()
+13. slice()
+14. Regular Expression with pandas
+15. Extracting information from text
+---------------------------------------------------
+Module 11: Date and Time Operations
+
+1. Introduction to DateTime
+2. to_datetime()
+3. DateTime Data types
+4. Extracting Year, Month and Day
+5. Hour, Minutes and Second
+6. .dt Accessor
+7. Date Formatting
+8. Date Arithmetic
+9. Date Differences
+10. Date Filtering
+11. date_range()
+12. Time series and Indexing
+13. Resampling
+14. Time-Based Grouping
+15. Time Zones
+16. Handling Invalid Dates
+
+---------------------------------------------------
+Module 12: File Handling and Data Import/Export
+
+1. Reading CSV files - read_csv()
+2. Writing CSV Files - to_csv()
+3. Reading Excel - read_excel()
+4. Writing Excel - to_excel()
+5. Reading json - read_json()
+6. writing json- to_json()
+7. Reading HTML - read_html()
+8. Reading SQL Databases - read_sql()
+9. Writing Data to SQL - to_sql()
+10. Reading parquet - read_parquet()
+11. Reading pickle Files 
+12. Handling large files
+13. chunksize
+14. Encoding and Delimeters
+15. Hanlding Headers and Missing Data During Import
+----------------------------------------------------------------------
+Module 13: Advanced Data Analysis and Statistical Operations
+1. Descriptive Statistics
+2. Mean, Median and Mode
+3. Variance and Standard Deviation
+4. Correlation
+5. Covariance
+6. corr()
+7. cov()
+8. quantile()
+9. cusum()
+10. cumprod()
+11. cumin() and cumax()
+12. percentage change
+13. Normalization
+14. Standardization
+15. Outliers Detection Using IQR
+16. Rolling window calcuations
+17. Expanding Window
+18. Correlation Matrix
+----------------------------------------------------------------
+
+Module 14: Advanced Pandas Concept
+1. MultiIndex DataFrame
+2. Hierachical Indexing
+3. stack() and unstack()
+4. pivot()
+5. pivot_table()
+6. melt()
+7. crosstab()
+8. cut()
+9. qcut()
+10. explode()
+11. get_dummies()
+12. categorical data
+13. Sparse Data Structures
+14. Window Functions
+15. Rolling operations
+16. Exapanding Operations
+17. EWM(Exponential Wieghted Functions)
+18. performation optimization
+19. memeory optimization
+20. Vectorization vs Loop
+
+---------------------------------------------------------------
+
+Module 15: Real-world Projects
+
+1. Sales Data Analysis
+2. Employee Data Analysis
+3. Student Performance Analysis
+4. Customer Segmentation
+5. E-Commerce Data Analysis
+6. Financial Data Analysis
+7. Covid-19 data Analysis
+8. Data Cleaning Project
+9. Exploratory  Data Analysis [EDA]
+10. Business KPI Analysis
+11. Monthly and Yearly sales reports
+12. Data Visualization with matplotlib
+13. Data Visualization with seaborn
+14. Dashboard Data preparation
+15. end-to-end Data analysis project.
+------------------------------------------------------
+
+
+
+--------------------------------------------------
+-------------------------------------------------------
+Module: 1 Introduction to pandas
+---------------------------------------
+1. What is pandas?
+2. Introduction to Data Analysis
+3. Feature and applications of pandas
+4. Advantages of pandas
+5. Pandas vs NumPy
+6. Pandas Series and DataFrame
+7. Pandas Installation
+8. Importing Pandas
+9. Understanding pandas documentation
+10. Introduction to Jupyter Notebook
+
+--------------------------------------------------------------
+
+
+Topic 1:
+What is Pandas?
+
+Pandas is an open-source python library used for data manipulation, data analysis and data preprocessing
+
+it is provides powerful data structures and function that helps us to work with structured data efficiently.
+
+Pandas is mainly used to work with:
+* Tabular data
+* CSV files
+* Excel Data
+* SQL databases
+* Time-Series data
+--------------------------------------------------------
+
+Panadas is Python library that provides easy-to-use data structure and tools for handling, cleaning, manipulating, analyzing, and transforming structured data.
+
+import pandas as pd
+
+data = {
+    "Employee_ID":[101,102,103,104,105],
+    "Name":["Rahul","Amit","Priya","Neha","Rohit"],
+    "Department":['IT',"HR","IT","Finance","HR"],
+    "Salary":[45000,35000,55000,40000,30000]
+}
+df = pd.DataFrame(data)
+df
+
+--------------------------------------
+ 
+Employee_ID	Name	Department	Salary
+0	101	Rahul	IT	45000
+1	102	Amit	HR	35000
+2	103	Priya	IT	55000
+3	104	Neha	Finance	40000
+4	105	Rohit	HR	30000
+-----------------------------------------------------------
+The company wants to answer these questions:
+1. What is the average employee salary?
+2. How many employees work in IT?
+3. Which employee receives the highest salary?
+4. how many employees work in HR?
+5. What is the total salary expenditure?
+
+Without pandas, we may need to write lengthy python code to perform these operations
+
+with Pandas, these operations become simple.
+
+
+--------------------------------------------------------------------------
+Origin of Pandas:
+
+* Pandas was originally developed by Wes McKinney.
+* It was created to make financial and statistical data analyzer easier.
+* It is built on top of NumPy.
+* It is open-source project.
+* The name Pandas is derived from Panel Data, a term used in statistics and econometrics.
+-------------------------------------------------------------------
+2. Introduction to Data Analysis
+----------------------------------------------
+What is Data?
+Data refers to raw facts, figure, observations, or information that can be collected and processed.
+
+Example:
+
+* Student marks
+* Employees salary
+* Customer details
+* product prices
+* Bank transactions
+* weather information
+--------------------------------------------------------------
+Types of Data
+1. Structured Data
+Data organized in a predefined format, usually rows and columns
+
+ID 	Name	Age
+1	Rahul	25
+2 	Amit 	27
+
+Examples:
+Excel, CSV,SQL Tables 
+----------------------------------------------
+
+
+2. Semi-Structured
+-------------------------
+Data that does not follow a strict tabular structure but contain organizational elements such as key and tags.
+
+example: JSON and XML
+-----------------------------------------------
+3. Unstructured Data
+Data that does not follows predefined tabular structure.
+
+Examples:
+
+* images
+* Videos
+* Audio
+* PDF documents
+* Text Documents.
+----------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
