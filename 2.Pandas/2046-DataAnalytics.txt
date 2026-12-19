@@ -915,6 +915,136 @@ Examples:
 * PDF documents
 * Text Documents.
 ----------------------------------------------------------------------------------------
+3.Unstrcutured Data
+Data that does not follow a predefined tabular structure.
+
+Example:
+
+Images
+videos
+Audios
+PDF documents
+Text Documents
+-------------------------------------------------------------------
+
+Role of Pandas in Data analysis
+
+Read CSV - read_csv()
+Read Excel - read_excel()
+View Data - head()-first 5 records, tail()-last 5 records
+Understand Data- info()
+Statical Summary - describe()
+Handling Missing- fillna()
+Remove Duplicate- drop_duplicates()
+Group Data- groupby()
+Combine Data- merge()
+Export Data- to_csv()
+-------------------------------------------------------------------
+
+>> 3. Feature and Application of pandas
+-----------------------------------------
+1. Fast and Efficient
+2. Handle large Datasets
+3. Missing Data handling
+	> df.isnull()
+	> df.dropna()
+	> df.fillna()
+4. Data filtering
+df[df['salary']>40000]
+
+5. Data Groupby
+df.groupby("Department")['salary'].mean()
+
+6. Data merging
+pd.merge(df1,df2, on="Employee_ID")
+------------------------------------------------------
+
+7. File Handling
+pandas supports multiple formats:
+* CSV
+* Excel
+* JSON
+* SQL
+* HTML
+* Parquet
+---------------------------------------------------
+8. Statistical Operations
+It supports:
+* Mean
+* Median
+* Mode
+* Standard Deviation
+* Variance
+* Correlation
+---------------------------------------------------
+
+9. Time Series Analysis
+10. Data Reshaping
+	stack, unstack, pivot,melt
+
+11. Application of pandas
+
+1. Business Analyst
+	 profit, express, business performance
+2. Finance
+	Stock Prices, financial transactions and investment
+3. Healthcare
+	patients records,
+	hospital performance
+	medical datasets
+4. E-Commerce
+	> Customer purchases,
+	> product performance and sales trends.
+5. Education
+	> Students marks, attendance, academic performance
+6. Data Science and Machine leaning
+	prepare datasets for machine learning algorithms
+
+4. Advantages of Pandas
+1. Easy to learn
+2. Data handling
+3. Data cleaning
+4. Data Integration
+5. Statistical analysis
+6. Flexible Indexing
+7. File Compatibility
+8. Time-Series Support
+9. Integration
+10. Open source
+
+
+----------------------------------------
+
+Pandas VS NumPy
+---------------------------------
+NumPy stands form Numerical python
+
+It is Python Library for numerical computing, mathematical operations and Multidimensional array processing.
+
+
+|Basic|			NumPy|				Pandas|
+|fullform| 		Numerical Python		| Derived from Panel Data
+|---------------
+|Main Purpose	|	Numerical computing		|Data manipulation and analysis
+-----------------------------------
+|Data Structure|	ndarry				|Series and Data Frame
+-----------------------------------------------
+|Dimenations|		N-Dimentation			| Mainly 1D and 2D structure
+--------------------------------------------
+|Lablels|		Position-based			|Label-based and position based
+---------------------------------------------------------------------
+|Data Types|		homogeneous type		|Different columns have different data(heterogeneous)
+----------------------------------------------------------------------
+|Missing Values|	NaN and other representations	|Dedicated missing values
+-----------------------------------------------------------
+|Statistical Analysis|	Mathematical Operations		|Statistical and tabular analysis
+----------------------------------------------------------------------------------
+ 	
+
+
+ 
+	
+
 
 
 
